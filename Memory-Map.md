@@ -800,7 +800,6 @@ where $92BF points to dialog text in memory</td>
       <td>countdown for draining lake</td>
       <td>&nbsp;</td>
     </tr>
-
     <tr>
       <td>04F8</td>
       <td>Invulnerable Timeout</td>
