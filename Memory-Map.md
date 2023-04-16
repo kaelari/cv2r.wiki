@@ -157,6 +157,16 @@
         </ul>
       </td>
     </tr>
+ <tr>
+      <td>0050</td>
+      <td>Current Area</td>
+      <td>&nbsp;</td>
+    </tr>
+ <tr>
+      <td>0051</td>
+      <td>Current Submap goes negative when transitioning screens to the left</td>
+      <td>&nbsp;</td>
+    </tr>
     <tr>
       <td>0053</td>
       <td>Simon x position relative to map (low byte)</td>
@@ -439,6 +449,17 @@ where $92BF points to dialog text in memory</td>
     <tr>
       <td>0110-0150</td>
       <td>Music</td>
+      <td>&nbsp;</td>
+    </tr>
+<tr>
+      <td>0194</td>
+      <td>marks room as drainable and sets 0195</td>
+      <td>&nbsp;</td>
+    </tr>
+
+<tr>
+      <td>0195</td>
+      <td>marks room as drainable and sets to 0 when drained</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
@@ -774,6 +795,12 @@ where $92BF points to dialog text in memory</td>
       <td>Object Work?</td>
       <td>&nbsp;</td>
     </tr>
+    <tr>
+      <td>04EA</td>
+      <td>countdown for draining lake</td>
+      <td>&nbsp;</td>
+    </tr>
+
     <tr>
       <td>04F8</td>
       <td>Invulnerable Timeout</td>
