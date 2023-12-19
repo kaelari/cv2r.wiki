@@ -591,27 +591,65 @@ where $92BF points to dialog text in memory</td>
     <td>03B7-03B9</td>
       <td>Weapon Index (See List)</td>
       <td><UL><LI>01 dagger</LI>
-<LI>
-02 silver knife</LI>
-<LI>
-03 gold knife</LI>
-<LI>
-04 holy water</LI>
-<LI>
-05 diamond</LI>
-<LI>
-06 sacred flame</LI>
-<LI>
-07 oak stake</LI>
-<LI>
-09 garlic</LI>
-<LI>
+<LI>02 silver knife</LI>
+<LI>03 gold knife</LI>
+<LI>04 holy water</LI>
+<LI>05 diamond</LI>
+<LI>06 sacred flame</LI>
+<LI>07 oak stake</LI>
+<LI>09 garlic</LI>
+</ul>
 </td>
     </tr>
     <tr>
       <td>03BA-03BF</td>
       <td>Object Index (See List)</td>
-      <td>&nbsp;</td>
+      <td><UL>
+<LI>01 bat</LI><LI>
+02 leech</LI><LI>
+03 skeleton</LI><LI>
+04 fishmen</LI><LI>
+05 spearknight</LI><LI>
+06 lizardman</LI><LI>
+07 water splash</LI><LI>
+08 eyeball</LI><LI>
+09 zigzag bat  </LI><LI>
+0A medusa head</LI><LI>
+0D bone thrower</LI><LI>
+0E Spider</LI><LI>
+0F Gargoyle</LI><LI>
+10 skull</LI><LI>
+11 mansion bat</LI><LI>
+12 wolf</LI><LI>
+13 werewolf</LI><LI>
+14 jumping zombie? </LI><LI>
+15 mudman</LI><LI>
+16 grabber</LI><LI>
+17 zombie</LI><LI>
+18 swamp ghoul? </LI><LI>
+1B Eagle</LI><LI>
+1C tornado? </LI><LI>
+1D fire ghoul</LI><LI>
+1F mansion blob</LI><LI>
+30 fireball</LI><LI>
+31 fireball? </LI><LI>
+32 flamedude fireball</LI><LI>
+33 spider web</LI><LI>
+34 block?</LI><LI>
+35 block?</LI><LI>
+37 small heart</LI><LI>
+38 Dead Hand</LI><LI>
+39 Ghost</LI><LI>
+3A Mummy</LI><LI>
+3B Harpy</LI><LI>
+3E Rock</LI><LI>
+3F flower</LI><LI>
+40 leech</LI><LI>
+41 blob</LI><LI>
+42 camilla</LI><LI>
+44 death</LI><LI>
+45 camilla tear (going down)</li>
+</ul></td>
     </tr>
     <tr>
       <td>03D8</td>
