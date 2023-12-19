@@ -590,7 +590,15 @@ where $92BF points to dialog text in memory</td>
     <tr>
       <td>03B7-03B9</td>
       <td>Weapon Index (See List)</td>
-      <td>&nbsp;</td>
+      <td>01 dagger<BR>
+02 silver knife<BR>
+03 gold knife<BR>
+04 holy water<BR>
+05 diamond
+06 sacred flame
+07 oak stake
+09 garlic
+</td>
     </tr>
     <tr>
       <td>03BA-03BF</td>
