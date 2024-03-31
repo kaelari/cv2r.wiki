@@ -45,6 +45,14 @@
         </ul>
       </td>
     </tr>
+<tr>
+      <td>002E</td>
+      <td>Random(ish) value</td>
+      <td>
+value is and $01 to determine odd or even for heart drop.
+      </td>
+    </tr>
+
     <tr>
       <td>0030</td>
       <td>objset, which determines which section of the map loads, as well as which pattern table loads for the enemies and NPCs</td>
