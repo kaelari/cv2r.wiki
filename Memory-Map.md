@@ -1,4 +1,3 @@
-
 <table>
   <tbody>
     <tr>
@@ -48,20 +47,18 @@
     <tr>
       <td>002E</td>
       <td>Random(ish) value</td>
-      <td>value is AND #$01 to determine odd or even for heart drop.
-      </td>
+      <td>value is AND #$01 to determine odd or even for heart drop.</td>
     </tr>
-
     <tr>
       <td>0030</td>
       <td>objset, which determines which section of the map loads, as well as which pattern table loads for the enemies and NPCs</td>
       <td><ul>
           <li>0x00 - Town</li>
           <li>0x01 - Mansion</li>
-<li>0x02 - Woods 1</li>
-<li>0x03 - Woods 2</li>
-<li>0x04 - Graveyard</li>
-<li>0x05 - Castlevania</li>
+          <li>0x02 - Woods 1</li>
+          <li>0x03 - Woods 2</li>
+          <li>0x04 - Graveyard</li>
+          <li>0x05 - Castlevania</li>
         </ul></td>
     </tr>
     <tr>
