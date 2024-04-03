@@ -45,7 +45,7 @@
         </ul>
       </td>
     </tr>
-<tr>
+    <tr>
       <td>002E</td>
       <td>Random(ish) value</td>
       <td>value is AND #$01 to determine odd or even for heart drop.
