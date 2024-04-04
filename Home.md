@@ -1,7 +1,7 @@
 Welcome to the cv2r wiki!
 # Welcome to the CV2R Wiki!
 
-What's CV2R you ask? It's the Castlevania II: Simon's Quest Randomizer written by [BloodSweatAndCode](https://github.com/BloodSweatAndCode)! In this wiki you'll find everything you need to play, race, and develop CV2R!
+What's CV2R you ask? It's the Castlevania II: Simon's Quest Randomizer written by [BloodSweatAndCode](https://github.com/BloodSweatAndCode) and [Kaelari](https://github.com/kaelari)! In this wiki you'll find everything you need to play, race, and develop CV2R!
 
 ## Play
 
@@ -13,7 +13,7 @@ If you want to talk about CV2R, have a race, get some help with gameplay or deve
 
 ## Contribute
 
-The [core cv2r repository](https://github.com/BloodSweatAndCode/cv2r) and the [cv2r.com website repository](https://github.com/BloodSweatAndCode/cv2r.com) are both on Github and are fully open source. You don't have to be a Javascript, assembly, or NES architecture whiz to contribute. The types on contributions we're looking for include:
+The [core cv2r repository](https://github.com/kaelari/cv2r) and the [cv2r.com website repository](https://github.com/BloodSweatAndCode/cv2r.com) are both on Github and are fully open source. You don't have to be a Javascript, assembly, or NES architecture whiz to contribute. The types on contributions we're looking for include:
 
 * Core Javascript code that handles all the randomization, tooling, and patch management
 * 6502 Assembly coding for the contents of the patches that modify game functionality
