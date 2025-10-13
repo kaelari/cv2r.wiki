@@ -126,7 +126,7 @@
           <li>0x02 - Silver Dagger</li>
           <li>0x04 - Golden Knife</li>
           <li>0x08 - Holy Water</li>
-          <li>0x10 - Crystal</li>
+          <li>0x10 - Diamond</li>
           <li>0x20 - Sacred Flame</li>
           <li>0x40 - Oak Stake</li>
         </ul>
