@@ -22,7 +22,9 @@ Dracula Rising | 0x06
 
 
 
+
 (source sl3DZ on discord)
+
 from 1FBC4 to 1FBCF there is DPCM Sample setup
 
 $1FBC4    0E 7F F3 17
