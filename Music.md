@@ -24,13 +24,21 @@ Dracula Rising | 0x06
 
 (source sl3DZ on discord)
 from 1FBC4 to 1FBCF there is DPCM Sample setup
+
 $1FBC4    0E 7F F3 17
+
 $1FBC8    0F 00 F0 0B
+
 $1FBCC    0F 00 F9 0A
 
+
+
 First byte is sample rate (00 - 0F)
+
 controls the DAC on the DPCM channel
+
 Third byte is place where sample is (00 - FF) [00 is $1FC00]
+
 Fourth byte is size (00 - FF) 
 
 ==================
